@@ -360,3 +360,19 @@ This project represents the integration of embedded systems, sensor technology, 
 If you find this project interesting, consider giving this repository a ⭐ on GitHub.
 
 **BiGlove – Making Communication More Accessible, One Gesture at a Time.**
+---
+
+## 📸 Project Gallery
+
+### 1. Circuit Interface
+![BiGlove Circuit Interface](circuit%20interface%20.jpeg)
+
+### 2. Hardware Simulation
+![BiGlove Hardware Simulation](simulation.jpeg)
+
+### 3. Project Screenshots
+<!-- Add more project images here -->
+
+---
+
+
