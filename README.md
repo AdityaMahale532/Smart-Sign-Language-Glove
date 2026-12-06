@@ -361,17 +361,23 @@ If you find this project interesting, consider giving this repository a ⭐ on G
 
 **BiGlove – Making Communication More Accessible, One Gesture at a Time.**
 ---
+---
 
 ## 📸 Project Gallery
 
-### 1. Circuit Interface
-![BiGlove Circuit Interface](circuit%20interface%20.jpeg)
+### 1. Hardware Prototype
+![BiGlove Prototype](prototype.png)
 
-### 2. Hardware Simulation
-![BiGlove Hardware Simulation](simulation.jpeg)
+### 2. Circuit Interface
+![Circuit Interface](circuit%20interface%20.jpeg)
 
-### 3. Project Screenshots
-<!-- Add more project images here -->
+### 3. Hardware Simulation
+![Hardware Simulation](simulation.jpeg)
+
+### 4. Working Module
+<!-- Working module image will be added here -->
+
+
 
 ---
 
