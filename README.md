@@ -374,9 +374,10 @@ If you find this project interesting, consider giving this repository a ⭐ on G
 ### 3. Hardware Simulation
 ![Hardware Simulation](simulation.jpeg)
 
-### 4. Working Module
-<!-- Working module image will be added here -->
 
+### 4. Working Module
+
+[▶ Watch BiGlove Working Demo](working%20module.mp4)
 
 
 ---
